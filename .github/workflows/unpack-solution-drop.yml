@@ -59,7 +59,7 @@ jobs:
           git checkout HEAD -- src/solution/README.md
 
       - name: Open pull request
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: solution/unpack-drop
           delete-branch: true
